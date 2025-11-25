@@ -1,0 +1,22 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.pxd
+*.pyo
+*.so
+*.egg-info/
+.python-version
+
+# Virtual environments
+.venv/
+venv/
+
+# Playwright/pytest caches (if added later)
+.pytest_cache/
+playwright/.cache/
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.swo
